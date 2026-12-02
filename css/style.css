@@ -1,0 +1,97 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+  margin: 0 auto;
+  max-width: 1100px;
+  padding: 10px;
+}
+
+h1 {
+  text-align: center;
+}
+
+p {
+  font-size: 18px;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  margin: 20px 0;
+}
+
+a {
+  color: #000;
+}
+
+/* Mobile view (mobile first, no media query): one column, 10px gap */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+figure {
+  margin: 0;
+  overflow: hidden;
+  text-align: center;
+  background-color: #fff8e1;
+  color: #1a1a1a;
+  border: 3px solid #b8860b;
+}
+
+figure img {
+  width: 100%;
+  display: block;
+}
+
+figcaption {
+  padding: 8px;
+  font-size: 18px;
+}
+
+/* Tablet view */
+@media (min-width: 772px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  figure {
+    border-radius: 50%;
+  }
+
+  figure:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Large screen view */
+@media (min-width: 992px) {
+  figure {
+    border-radius: 0;
+  }
+
+  figure:nth-child(3n) {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Dark color scheme */
+@media (prefers-color-scheme: dark) {
+  figure {
+    background-color: #1a1a2e;
+    color: #ffd966;
+    border-color: #000000;
+  }
+}
