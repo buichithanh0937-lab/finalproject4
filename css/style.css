@@ -27,8 +27,6 @@ footer {
 a {
   color: #000;
 }
-
-/* Mobile view (mobile first, no media query): one column, 10px gap */
 .grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -53,8 +51,6 @@ figcaption {
   padding: 8px;
   font-size: 18px;
 }
-
-/* Tablet view */
 @media (min-width: 772px) {
   .grid {
     grid-template-columns: 1fr 1fr;
@@ -68,8 +64,6 @@ figcaption {
     grid-column: 1 / -1;
   }
 }
-
-/* Large screen view */
 @media (min-width: 992px) {
   figure {
     border-radius: 0;
@@ -79,15 +73,11 @@ figcaption {
     grid-column: 1 / -1;
   }
 }
-
-/* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
 }
-
-/* Dark color scheme */
 @media (prefers-color-scheme: dark) {
   figure {
     background-color: #1a1a2e;
